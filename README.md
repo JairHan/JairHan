@@ -39,6 +39,7 @@ AI · Agent · Python · Web Development · Developer Tools
 | :--- | :--- | :---: |
 | [githubStar](https://github.com/JairHan/githubStar) | 原生 macOS GitHub 浏览器，支持热门仓库、每周涨星、动态、搜索与 GitHub Star。 | ![Stars](https://img.shields.io/github/stars/JairHan/githubStar?style=flat-square&color=eab308&v=public) |
 | [Fund](https://github.com/JairHan/Fund) | 基金净值实时估算工具，支持持仓穿透、实时行情和 Docker 部署。 | ![Stars](https://img.shields.io/github/stars/JairHan/Fund?style=flat-square&color=eab308) |
+| [棋眸 QiMou](https://github.com/JairHan/JieqiVision-Mac) | 维护棋眸 Windows 版，支持中国象棋与揭棋的棋盘识别、吃子记录和多引擎复盘。[下载最新版](https://github.com/JairHan/JieqiVision-Mac/releases/latest) | ![Stars](https://img.shields.io/github/stars/JairHan/JieqiVision-Mac?style=flat-square&color=eab308) |
 | [chess-helper-app](https://github.com/JairHan/chess-helper-app) | 中国象棋辅助工具，支持 JJ象棋、天天象棋，提供走法推荐。 | ![Stars](https://img.shields.io/github/stars/JairHan/chess-helper-app?style=flat-square&color=eab308) |
 | [zsh-completions-translate-plugin](https://github.com/JairHan/zsh-completions-translate-plugin) | 为 Zsh 补全参数说明提供中文翻译、缓存与终端对齐显示。 | ![Stars](https://img.shields.io/github/stars/JairHan/zsh-completions-translate-plugin?style=flat-square&color=eab308) |
 | [deliCheck](https://github.com/JairHan/deliCheck) | 得力 e+ GPS 定位签到工具，支持配合青龙面板使用。 | ![Stars](https://img.shields.io/github/stars/JairHan/deliCheck?style=flat-square&color=eab308) |
